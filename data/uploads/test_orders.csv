@@ -1,0 +1,4 @@
+order_no,sku_code,qty
+ORD001,SKU001,5
+ORD001,SKU002,3
+ORD002,SKU001,2

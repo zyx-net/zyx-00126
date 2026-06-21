@@ -1,0 +1,3 @@
+﻿ID,动作,实体,实体ID,详情,操作人,时间
+2,PICK,WaveItem,2,"{'wave_id': 1, 'picked_qty': 2, 'shorted_qty': 1, 'shorted_reason': '货架上只有2件', 'location_id': 3, 'sku_id': 2}",system,2026-06-21 10:11:03.105848
+1,GENERATE,Wave,1,"{'wave_no': 'W20260621101051', 'order_count': 2, 'item_count': 2}",system,2026-06-21 10:10:51.015204
